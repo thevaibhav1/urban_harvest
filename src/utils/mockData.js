@@ -1,0 +1,137 @@
+export const mockDashboardData = {
+  stats: {
+    totalOrders: 2543,
+    revenue: 124678.9,
+    activeUsers: 1240,
+    pendingDeliveries: 67,
+  },
+  recentOrders: [
+    {
+      id: "ORD-001",
+      customer: "John Doe",
+      items: "Fresh Vegetables, Fruits & Bread",
+      amount: 45.99,
+      status: "delivered",
+      date: "2025-05-20",
+    },
+    {
+      id: "ORD-002",
+      customer: "Jane Smith",
+      items: "Organic Milk, Eggs & Cheese",
+      amount: 23.5,
+      status: "pending",
+      date: "2025-05-20",
+    },
+    {
+      id: "ORD-003",
+      customer: "Rahul Sharma",
+      items: "Chicken, Rice & Spices",
+      amount: 67.8,
+      status: "processing",
+      date: "2025-05-19",
+    },
+    {
+      id: "ORD-004",
+      customer: "Priya Patel",
+      items: "Fresh Juice, Salad & Yogurt",
+      amount: 34.2,
+      status: "delivered",
+      date: "2025-05-19",
+    },
+    {
+      id: "ORD-005",
+      customer: "Amit Kumar",
+      items: "Salmon, Broccoli & Rice",
+      amount: 89.99,
+      status: "cancelled",
+      date: "2025-05-18",
+    },
+    {
+      id: "ORD-006",
+      customer: "Sneha Reddy",
+      items: "Paneer, Roti & Vegetables",
+      amount: 52.75,
+      status: "delivered",
+      date: "2025-05-18",
+    },
+  ],
+};
+
+export const mockProducts = [
+  {
+    id: 1,
+    name: "Fresh Tomatoes",
+    category: "Vegetables",
+    price: 4.99,
+    stock: 150,
+  },
+  {
+    id: 2,
+    name: "Organic Apples",
+    category: "Fruits",
+    price: 6.99,
+    stock: 80,
+  },
+  {
+    id: 3,
+    name: "Fresh Milk",
+    category: "Dairy",
+    price: 3.49,
+    stock: 120,
+  },
+  {
+    id: 4,
+    name: "Whole Wheat Bread",
+    category: "Bakery",
+    price: 2.99,
+    stock: 45,
+  },
+  {
+    id: 5,
+    name: "Farm Fresh Eggs",
+    category: "Dairy",
+    price: 5.99,
+    stock: 200,
+  },
+  {
+    id: 6,
+    name: "Green Lettuce",
+    category: "Vegetables",
+    price: 2.49,
+    stock: 0,
+  },
+  {
+    id: 7,
+    name: "Fresh Carrots",
+    category: "Vegetables",
+    price: 3.29,
+    stock: 95,
+  },
+  {
+    id: 8,
+    name: "Broccoli",
+    category: "Vegetables",
+    price: 4.49,
+    stock: 60,
+  },
+  {
+    id: 9,
+    name: "Bananas",
+    category: "Fruits",
+    price: 2.99,
+    stock: 150,
+  },
+  {
+    id: 10,
+    name: "Chicken Breast",
+    category: "Meat",
+    price: 12.99,
+    stock: 75,
+  },
+];
+
+export const mockUser = {
+  name: "Vaibhav Sharma",
+  email: "admin@urbanharvest.com",
+  role: "Administrator",
+};
